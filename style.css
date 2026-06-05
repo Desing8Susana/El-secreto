@@ -1,0 +1,138 @@
+body{
+    margin:0;
+    background:#111;
+    font-family:Arial, sans-serif;
+}
+
+/* 🔥 INICIO */
+#inicio{
+    text-align:center;
+    color:white;
+    padding:40px;
+}
+
+#inicio h1{
+    color:gold;
+}
+
+/* 🧾 INPUT NOMBRE (ARREGLADO) */
+#inicio input{
+    padding:12px;
+    font-size:18px;
+    width:320px;
+    max-width:90%;
+    border:2px solid #444;
+    outline:none;
+    border-radius:10px;
+    text-align:center;
+    background:#222;
+    color:white;
+    transition:0.2s;
+}
+
+#inicio input::placeholder{
+    color:#aaa;
+    font-size:16px;
+    text-align:center;
+}
+
+/* ❌ ERROR INPUT */
+.error{
+    border:2px solid red !important;
+    animation:shake 0.3s;
+}
+
+@keyframes shake{
+    0%{ transform:translateX(0); }
+    25%{ transform:translateX(-5px); }
+    50%{ transform:translateX(5px); }
+    100%{ transform:translateX(0); }
+}
+
+/* 🎮 BOTÓN */
+#inicio button{
+    padding:12px 25px;
+    font-size:20px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+/* 🎮 JUEGO */
+#juego{
+    display:none;
+}
+
+/* 📊 BARRA */
+#barra{
+    background:white;
+    padding:12px;
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+}
+
+/* 🖼️ ESCENA */
+#escena{
+    position:relative;
+    max-width:1024px;
+    margin:auto;
+}
+
+#fotoEscena{
+    width:100%;
+    display:block;
+}
+
+#zonas{
+    position:absolute;
+    inset:0;
+}
+
+.zona{
+    position:absolute;
+    background:transparent;
+    border:none;
+    cursor:pointer;
+}
+
+/* 💬 CAJA MENSAJE */
+#mensaje{
+    position:absolute;
+    top:15%;
+    left:31%;
+    width:34%;
+    background:white;
+    border-radius:1.5vw;
+    padding:1.5vw;
+    text-align:center;
+    box-shadow:0 0 12px rgba(0,0,0,.35);
+    z-index:10;
+}
+
+#saludo{
+    margin-top:0;
+    margin-bottom:1vw;
+    color:#333;
+    font-size:clamp(12px, 2vw, 32px);
+}
+
+#textoHistoria{
+    color:#222;
+    line-height:1.4;
+    font-size:clamp(8px, 1.25vw, 20px);
+}
+
+/* 📱 MÓVIL */
+@media (max-width:700px){
+
+    #mensaje{
+        top:15%;
+        left:30%;
+        width:38%;
+        padding:1vw;
+    }
+
+    #textoHistoria{
+        font-size:clamp(7px, 1.8vw, 14px);
+    }
+}
